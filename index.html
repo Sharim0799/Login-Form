@@ -3,141 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Secure Login</title>
-    <script src="./fb.js"></script>
+    <title>Facebook - Log In or Sign Up</title>
     <link rel="stylesheet" href="./fb.css">
 </head>
 <body>
-    
-<!-- <p id="text">
-    Lorem ipsum dolor sit amet.
-</p>
-<button onclick="changeText()">follow
-</button>
-
-<script>
-    function changeText() {
-        document.getElementById("text").
-        textContent = "following";
-        
-    } -->
-        <!-- </script> -->
-
-<!-- <h2 id="heading">Welcome to My Page</h2>
-<p id="text">Lorem ipsum dolor sit amet.</p>
-
-<button onclick="changeText()">Follow</button>
-
-<script>
-  function changeText() {
-    document.getElementById("text").textContent = "Following";
-
-    const heading = document.getElementById("heading");
-    heading.style.color = "blue";
-    heading.style.fontSize = "30px";
-      const text = document.getElementById
-      ("text")
-      text.style.color = " green";
-  } -->
-<!-- 
-</script> -->
-
-
-  <!-- <h2 class="heading">Original Heading</h2>
-  <p class="text">This is the original paragraph.</p>
-
-  <button onclick="changeContent()">Change Content</button>
-
-  <script>
-    function changeContent() {
-      const para = document.querySelector(".text");
-      para.textContent = "This paragraph was modified using querySelector.";
-
-      const heading = document.querySelector(".heading");
-      heading.style.color = "green";
-      heading.style.fontSize = "28px";
-    }
-  </script> -->
-
-
-
-  <!-- <div id="container">
-    <p>First line of text.</p>
-  </div>
-
-  <button onclick="addLine()">Add New Line</button>
-
-  <script>
-    function addLine() {
-      document.getElementById("container").innerHTML =
-         "this is a new line added with innerHTML";
-    }
-  </script> -->
-
-
-  
-  <!-- <h2 class="title">This is a heading</h2>
-  <button onclick="changeStyle()">Change Style</button>
-
-  <script>
-    function changeStyle() {
-      const heading = document.querySelector(".title");
-      heading.style.color = "red";
-      heading.style.fontSize = "32px";
-      heading.style.textTransform = "uppercase";
-    }
-  </script> -->
-
-
-<!-- 
-  <div id="box" style="width:200px; height:100px; background-color:lightgray;">
-    This is a box
-  </div>
-
-  <button onclick="changeColor()">Change Background</button>
-
-  <script>
-    function changeColor() {
-      const box = document.getElementById("box");
-      box.style.backgroundColor = "skyblue";
-    }
-  </script> -->
-
-
-  <!-- <p id="para1">This is the first paragraph.</p>
-  <p id="para2">This is the second paragraph.</p>
-
-  <button onclick="changeText()">Change Text</button>
-
-  <script>
-    function changeText() {
-      document.getElementById("para1").textContent = "First paragraph updated!";
-      document.getElementById("para2").textContent = "Second paragraph updated!";
-    }
-  </script> -->
-
     <!-- Facebook Login Page -->
-    <div class="fb-container">
-        <div class="fb-header">
+    <main class="fb-container">
+        <!-- Header Section -->
+        <header class="fb-header">
             <h1>facebook</h1>
             <p>Connect with friends and the world around you on Facebook.</p>
-        </div>
+        </header>
 
-        <div class="fb-login-box">
-            <form id="loginForm">
-                <!-- Email/Phone Field -->
+        <!-- Login Form -->
+        <section class="fb-login-box">
+            <form id="loginForm" novalidate>
+                <!-- Email/Phone Input -->
                 <div class="form-group">
                     <input 
                         type="text" 
-                        id="phone" 
-                        name="phone" 
+                        id="emailPhone" 
+                        name="emailPhone" 
                         class="fb-input" 
                         placeholder="Email or phone number"
+                        required
+                        autocomplete="username"
                     >
-                    <div id="phone-error" class="error-message"></div>
+                    <div id="email-error" class="error-message" role="alert"></div>
                 </div>
 
-                <!-- Password Field -->
+                <!-- Password Input -->
                 <div class="form-group">
                     <div class="password-wrapper">
                         <input 
@@ -146,14 +41,23 @@
                             name="password" 
                             class="fb-input" 
                             placeholder="Password"
+                            required
+                            autocomplete="current-password"
                         >
-                        <button type="button" class="show-pass-btn" id="show-pass-btn">👁️</button>
+                        <button 
+                            type="button" 
+                            class="show-pass-btn" 
+                            id="showPassBtn"
+                            aria-label="Show password"
+                        >
+                            👁️
+                        </button>
                     </div>
-                    <div id="password-error" class="error-message"></div>
+                    <div id="password-error" class="error-message" role="alert"></div>
                 </div>
 
                 <!-- Login Button -->
-                <button type="submit" class="fb-login-btn" id="submit-btn">
+                <button type="submit" class="fb-login-btn">
                     Log In
                 </button>
 
@@ -166,17 +70,18 @@
                 <div class="fb-divider"></div>
                 
                 <!-- Create Account Button -->
-                <button type="button" class="fb-create-btn" id="create-account-btn">
+                <button type="button" class="fb-create-btn" id="createAccountBtn">
                     Create New Account
                 </button>
             </form>
-        </div>
+        </section>
 
         <!-- Footer -->
-        <div class="fb-footer">
+        <footer class="fb-footer">
             <p><strong>Create a Page</strong> for a celebrity, brand or business.</p>
-        </div>
-    </div>
+        </footer>
+    </main>
 
+    <script src="./fb.js"></script>
 </body>
 </html>
