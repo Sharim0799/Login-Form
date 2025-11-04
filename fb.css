@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.fb-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.fb-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.fb-header h1 {
+    color: #1877f2;
+    font-size: 56px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: 'Klavika', sans-serif;
+}
+
+.fb-header p {
+    color: #1c1e21;
+    font-size: 28px;
+    font-weight: normal;
+    line-height: 32px;
+    width: 500px;
+    max-width: 100%;
+}
+
+.fb-login-box {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 396px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.fb-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 17px;
+    line-height: 16px;
+    background-color: #fff;
+    transition: border-color 0.2s;
+}
+
+.fb-input:focus {
+    outline: none;
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.fb-input::placeholder {
+    color: #8a8d91;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.show-pass-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #8a8d91;
+    padding: 4px;
+}
+
+.show-pass-btn:hover {
+    color: #1877f2;
+}
+
+.fb-login-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 16px;
+}
+
+.fb-login-btn:hover {
+    background: #166fe5;
+}
+
+.fb-forgot {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.forgot-link {
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.fb-divider {
+    border-bottom: 1px solid #dadde1;
+    margin: 20px 0;
+}
+
+.fb-create-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 12px 16px;
+    background: #42b883;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.fb-create-btn:hover {
+    background: #36a370;
+}
+
+.fb-footer {
+    margin-top: 28px;
+    text-align: center;
+}
+
+.fb-footer p {
+    color: #1c1e21;
+    font-size: 14px;
+}
+
+.error-message {
+    color: #f02849;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .fb-header h1 {
+        font-size: 40px;
+    }
+    
+    .fb-header p {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    
+    .fb-login-box {
+        padding: 16px;
+    }
+    
+    .fb-input {
+        font-size: 16px;
+    }
+}
